@@ -16,7 +16,10 @@
 ## Файлы
 
 - `index.html`: разметка страницы.
-- `css/style.css`: оформление на CSS, сетки Flexbox и CSS Grid, медиазапросы.
+- `css/style.css`: подключение всех стилей.
+- `css/base.css`: общие стили, контейнер, кнопки и сетка карточек.
+- `css/header.css`, `css/hero.css`, `css/catalog.css`, `css/products.css`, `css/promo.css`, `css/benefits.css`, `css/footer.css`: оформление отдельных блоков страницы.
+- `css/responsive.css`: стили для планшетов и смартфонов.
 - `images/`: иллюстрации для баннеров и карточек.
 
 Цены и контакты приведены для учебного примера.
