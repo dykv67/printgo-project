@@ -1,0 +1,30 @@
+.promo {
+    padding: 56px 0;
+    background-color: #fff4ec;
+}
+
+.promo-inner {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.promo-content {
+    flex: 1;
+}
+
+.promo-content h2 {
+    margin: 0 0 16px;
+    font-size: 34px;
+}
+
+.promo-content p {
+    margin: 0 0 22px;
+    line-height: 1.5;
+}
+
+.promo-image {
+    width: 48%;
+    height: auto;
+    border-radius: 16px;
+}

@@ -1,0 +1,22 @@
+.hero {
+    padding: 90px 0;
+    background-color: #eeecff;
+    background-image: url("../images/banner.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    width: 46%;
+    max-width: 500px;
+}
+
+.hero h1 {
+    margin: 0 0 18px;
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 0 0 24px;
+    font-size: 18px;
+}

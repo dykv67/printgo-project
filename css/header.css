@@ -1,0 +1,128 @@
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e6ed;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 72px;
+}
+
+.logo {
+    color: #4033bb;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+}
+
+.site-nav a {
+    margin-left: 20px;
+    color: #20243a;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.site-nav a:hover {
+    color: #4033bb;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+}
+
+.header-actions button {
+    margin-left: 8px;
+    padding: 8px 10px;
+    border: 1px solid #e4e6ed;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #20243a;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.header-actions button:hover {
+    background-color: #eeecff;
+}
+
+.header-actions button {
+    position: relative;
+    padding-left: 34px;
+}
+
+.header-actions button::before,
+.header-actions button::after {
+    content: "";
+    position: absolute;
+}
+
+.header-actions button::before,
+.action-profile::after {
+    border: 2px solid #4033bb;
+}
+
+.action-search::before {
+    top: 8px;
+    left: 12px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.action-search::after {
+    top: 19px;
+    left: 17px;
+    width: 3px;
+    height: 7px;
+    background-color: #4033bb;
+}
+
+.action-profile::before {
+    top: 6px;
+    left: 14px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+}
+
+.action-profile::after {
+    top: 17px;
+    left: 10px;
+    width: 13px;
+    height: 6px;
+    border-radius: 8px 8px 2px 2px;
+}
+
+.action-cart::before {
+    top: 8px;
+    left: 9px;
+    width: 16px;
+    height: 10px;
+    border-radius: 2px 2px 5px 5px;
+}
+
+.action-cart::after {
+    top: 24px;
+    left: 12px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #4033bb;
+    box-shadow: 10px 0 #4033bb;
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
